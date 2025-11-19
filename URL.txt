@@ -1,0 +1,13 @@
+ur Repositorio GitHub
+https://github.com/Arthoss/Calculadora
+
+URL comando para ingresar al proyecto sonarqube
+https://sonarcloud.io/code?id=Arthoss_Calculatora3
+
+URL para ejecutar el escáner
+dotnet  sonarscanner  begin  \ 
+  /o:"arthoss"  \ 
+  /k:"Arthoss_Calculatora3"  \ 
+  /d:sonar.token="64066749d41fc0d2ce736ba6c7d567a2ad62150b"
+dotnet  build
+ Fin del escáner de sonda  dotnet /d:sonar.token="64066749d41fc0d2ce736ba6c7d567a2ad62150b" 
